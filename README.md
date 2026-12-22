@@ -1,4 +1,4 @@
-## Hi there 👋
+i know im very a boring person to conversate with but pls int😢
 
 <!--
 **larpfox/larpfox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
