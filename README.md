@@ -1,5 +1,4 @@
-i know im very a boring person to conversate with but pls int😢
-
+iwc iwec iwvec dni dnt dnc dnb dncov dniuf dntuf dncuf dnbuf dncovuf
 <!--
 **larpfox/larpfox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
